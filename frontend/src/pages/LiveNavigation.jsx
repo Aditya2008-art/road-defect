@@ -10,7 +10,9 @@ import {
   useMapEvents,
 } from 'react-leaflet';
 
-const API_BASE = 'http://localhost:5000/api';
+// const API_BASE = 'http://localhost:5000/api';
+const API_BASE = '/api';
+
 
 // Helper component: lets user click on the map to set their destination
 function DestinationPicker({ setDestination }) {
@@ -72,6 +74,7 @@ export default function LiveNavigation() {
     }
   };
 
+  
 
 
   useEffect(() => {

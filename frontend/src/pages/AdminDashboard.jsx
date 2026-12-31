@@ -5,7 +5,9 @@ import L from 'leaflet';
 window.L=L;
 import 'leaflet.heat';
 
-const API_BASE = 'http://localhost:5000/api';
+// const API_BASE = 'http://localhost:5000/api';
+const API_BASE = '/api';
+
 
 // Custom Leaflet Heatmap Layer Component
 function HeatmapLayer({ points, showHeatmap }) {

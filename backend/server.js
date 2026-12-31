@@ -1,3 +1,4 @@
+const path = require('path');
 const express = require('express');
 const cors = require('cors');
 require('dotenv').config();
@@ -47,6 +48,13 @@ app.post('/api/test-sla', async (req, res) => {
   await checkOverdueDefects();
   res.json({ message: 'SLA check executed! Check your VS Code terminal / email.' });
 });
+// Serve built React frontend in production
+app.use(express.static(path.join(__dirname, '../frontend/dist')));
+
+app.use((req, res) => {
+  res.sendFile(path.join(__dirname, '../frontend/dist/index.html'));
+});
+
 
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {

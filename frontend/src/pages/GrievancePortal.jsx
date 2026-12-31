@@ -15,7 +15,9 @@ L.Icon.Default.mergeOptions({
   shadowUrl: markerShadow,
 });
 
-const API_BASE = 'http://localhost:5000/api';
+// const API_BASE = 'http://localhost:5000/api';
+const API_BASE = '/api';
+
 
 // Helper component: lets user click on the map to move the pin
 function LocationPicker({ position, setPosition }) {
