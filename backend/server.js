@@ -15,9 +15,9 @@ app.use(cors());
 app.use(express.json());
 
 // 1. Basic health-check route
-app.get('/', (req, res) => {
-  res.json({ message: 'Road Defect Detection API is running!' });
-});
+// app.get('/', (req, res) => {
+//   res.json({ message: 'Road Defect Detection API is running!' });
+// });
 
 // 2. Database connection test route
 app.get('/api/test-db', async (req, res) => {
